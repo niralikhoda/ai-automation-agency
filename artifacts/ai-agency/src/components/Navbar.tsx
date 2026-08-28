@@ -12,10 +12,10 @@ export function Navbar() {
       <div className="container mx-auto px-6 h-20 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
           <div className="w-8 h-8 bg-primary rounded-sm flex items-center justify-center font-mono text-primary-foreground font-bold text-lg group-hover:scale-95 transition-transform">
-            O
+            P
           </div>
           <span className="font-display font-bold text-xl tracking-wide">
-            O-VOID
+            PIQNALYTIX
           </span>
         </Link>
 
@@ -26,7 +26,7 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <a href="#contact" className="hidden md:flex h-10 px-6 items-center justify-center bg-white/5 hover:bg-primary hover:text-primary-foreground text-foreground font-mono text-sm uppercase tracking-wider transition-all duration-300">
+          <a href="https://wa.me/918160052455" target="_blank" rel="noopener noreferrer" className="hidden md:flex h-10 px-6 items-center justify-center bg-white/5 hover:bg-primary hover:text-primary-foreground text-foreground font-mono text-sm uppercase tracking-wider transition-all duration-300">
             Initialize
           </a>
         </div>
