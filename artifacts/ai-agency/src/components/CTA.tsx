@@ -4,7 +4,7 @@ import textureBg from "@assets/generated_images/texture.png";
 
 export function CTA() {
   return (
-    <section id="contact" className="py-32 relative overflow-hidden bg-[#020202]">
+    <section id="contact" className="pt-10 pb-20 md:pt-12 md:pb-24 relative overflow-hidden bg-[#020202]">
       {/* Background Texture */}
       <div 
         className="absolute inset-0 opacity-20 mix-blend-screen"
@@ -26,22 +26,27 @@ export function CTA() {
           
           <Reveal delay={0.1}>
             <h2 className="text-4xl md:text-6xl font-display font-bold mb-6">
-              Ready to upgrade your infrastructure?
+              Ready to automate?
             </h2>
           </Reveal>
           
           <Reveal delay={0.2}>
             <p className="text-xl text-muted-foreground font-light mb-12 max-w-2xl mx-auto">
-              Schedule a technical audit. We'll show you exactly where your operations are leaking time and capital, and how we'll fix it.
+              Book a 30-minute audit call. We'll map your biggest bottleneck and show you exactly what to build first.
             </p>
           </Reveal>
           
           <Reveal delay={0.3}>
-            <button className="group relative inline-flex h-16 items-center justify-center bg-foreground px-12 text-background font-mono uppercase tracking-widest text-sm hover:bg-primary hover:text-primary-foreground transition-all duration-300">
+            <a
+              href="https://wa.me/918160052455"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative inline-flex h-16 items-center justify-center bg-foreground px-12 text-background font-mono uppercase tracking-widest text-sm hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+            >
               <span className="flex items-center gap-3">
-                Request Audit <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                Initialize <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </span>
-            </button>
+            </a>
             <div className="mt-8 font-mono text-xs text-muted-foreground uppercase tracking-widest">
               Limited bandwidth. Serious inquiries only.
             </div>

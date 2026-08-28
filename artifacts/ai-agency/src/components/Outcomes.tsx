@@ -2,29 +2,29 @@ import { Reveal } from "./ui/motion-reveal";
 
 const outcomes = [
   {
-    stat: "12,000+",
-    label: "Hours Saved Monthly",
-    company: "Global Logistics Co."
+    stat: "2,200+",
+    label: "Queries Handled Monthly",
+    company: "Global Enterprise"
   },
   {
-    stat: "$2.4M",
-    label: "Cost Reduction",
-    company: "Enterprise SaaS"
+    stat: "60%",
+    label: "Faster Lead Response",
+    company: "Real Estate"
   },
   {
-    stat: "99.9%",
-    label: "Error Rate Reduction",
-    company: "Fintech Startup"
+    stat: "3x",
+    label: "Content Output",
+    company: "Hospitality"
   }
 ];
 
 export function Outcomes() {
   return (
-    <section id="outcomes" className="py-32 bg-[#050505] border-y border-white/5 relative">
+    <section id="outcomes" className="pt-12 pb-8 md:pt-10 md:pb-10 scroll-mt-28 bg-[#050505] border-y border-white/5 relative">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-[1px] bg-gradient-to-r from-transparent via-primary/50 to-transparent" />
       
       <div className="container mx-auto px-6">
-        <div className="text-center max-w-3xl mx-auto mb-20">
+        <div className="text-center max-w-3xl mx-auto mb-10 md:mb-8">
           <Reveal>
             <div className="font-mono text-primary uppercase tracking-widest text-sm mb-4">03. Performance Metrics</div>
           </Reveal>
@@ -51,7 +51,7 @@ export function Outcomes() {
                 <div className="h-px w-full bg-white/5 mb-6" />
                 
                 <div className="text-sm text-muted-foreground flex items-center justify-between">
-                  <span>Client Case</span>
+                  <span>Sector</span>
                   <span className="text-white/80">{outcome.company}</span>
                 </div>
               </div>
