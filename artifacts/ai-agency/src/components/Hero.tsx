@@ -36,22 +36,22 @@ export function Hero() {
 
           <Reveal delay={0.2}>
             <h1 className="text-6xl md:text-8xl font-display font-bold leading-[1.1] tracking-tighter mb-8 text-foreground">
-              We build <span className="text-white/20">machines</span><br />
-              that build <span className="text-primary">businesses.</span>
+              We build <span className="text-white/20">AI agents</span><br />
+              that amplify <span className="text-primary">businesses.</span>
             </h1>
           </Reveal>
 
           <Reveal delay={0.3}>
             <p className="text-xl md:text-2xl text-muted-foreground font-light max-w-2xl mb-12 leading-relaxed">
-              Stop throwing humans at repetitive problems. We engineer precise, high-performance AI workflows that scale your operations infinitely.
+              Stop throwing humans at repetitive problems. We engineer production AI: multi-agent orchestration and human-in-the-loop control.
             </p>
           </Reveal>
 
           <Reveal delay={0.4}>
             <div className="flex flex-col sm:flex-row gap-6">
-              <a href="#contact" className="group relative inline-flex h-14 items-center justify-center bg-primary px-8 text-primary-foreground font-mono uppercase tracking-wider overflow-hidden">
+              <a href="https://wa.me/918160052455" target="_blank" rel="noopener noreferrer" className="group relative inline-flex h-14 items-center justify-center bg-primary px-8 text-primary-foreground font-mono uppercase tracking-wider overflow-hidden">
                 <span className="relative z-10 flex items-center gap-3">
-                  Deploy Systems <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  Book an Audit <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </span>
                 <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out" />
               </a>
